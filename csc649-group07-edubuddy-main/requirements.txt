@@ -1,5 +1,0 @@
-openai
-pandas
-sentence-transformers
-python-dotenv
-streamlit
